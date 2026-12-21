@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>落とし物詳細 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header-inner">
+            <h1>落とし物管理システム</h1>
+            <nav>
+                <a href="lostlist.html" class="active">落とし物一覧</a>
+                <a href="lostregister.html">落とし物登録</a>
+                <a href="login.html">ログアウト</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="detail-container">
+
+        <!-- パンくずリスト -->
+        <div class="breadcrumb">
+            <a href="lostlist.html">落とし物一覧</a>
+            <span> ＞ 落とし物詳細</span>
+        </div>
+
+        <h2 class="detail-page-title">落とし物詳細</h2>
+
+        <section class="detail-card">
+
+            <!-- 落とし物画像 -->
+            <div class="detail-image">
+                <div class="placeholder">
+                    財布の画像
+                </div>
+            </div>
+
+            <!-- 落とし物情報 -->
+            <div class="detail-info">
+
+                <span class="category-tag">財布・貴重品</span>
+
+                <h3 id="item-name">黒色の財布</h3>
+
+                <div class="status-label">
+                    保管中
+                </div>
+
+                <table class="detail-table">
+                    <tr>
+                        <th>カテゴリ</th>
+                        <td id="item-category">財布・貴重品</td>
+                    </tr>
+
+                    <tr>
+                        <th>発見場所</th>
+                        <td id="item-place">学生食堂</td>
+                    </tr>
+
+                    <tr>
+                        <th>発見日</th>
+                        <td id="item-date">2026年11月20日</td>
+                    </tr>
+
+                    <tr>
+                        <th>特徴</th>
+                        <td id="item-feature">黒色、二つ折りの財布</td>
+                    </tr>
+
+                    <tr>
+                        <th>保管状況</th>
+                        <td>施設管理室にて保管中</td>
+                    </tr>
+                </table>
+
+                <p class="detail-notice">
+                    この落とし物に心当たりがある場合は、
+                    以下のボタンから受け取りを申し込んでください。
+                </p>
+
+                <div class="detail-actions">
+                    <a href="lostlist.html" class="back-button">
+                        一覧に戻る
+                    </a>
+
+                    <a href="application.html?id=1" class="apply-button">
+                        受け取りを申し込む
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 落とし物管理システム</p>
+    </footer>
+
+</body>
+</html>

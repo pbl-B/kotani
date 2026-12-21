@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>紛失物詳細 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1>落とし物管理システム</h1>
+        <nav>
+            <a href="lostlist.html">落とし物一覧</a>
+            <a href="missinglist.html">紛失物一覧</a>
+            <a href="login.html">ログアウト</a>
+        </nav>
+    </div>
+</header>
+
+<main class="detail-container">
+
+    <div class="breadcrumb">
+        <a href="missinglist.html">紛失物一覧</a>
+        <span> ＞ </span>
+        <span>紛失物詳細</span>
+    </div>
+
+    <div class="page-heading">
+        <h2>紛失物詳細</h2>
+        <p>登録された紛失物の情報を確認できます。</p>
+    </div>
+
+    <div class="detail-card">
+
+        <div class="detail-image">
+            <div class="placeholder" id="missing-image">
+                写真なし
+            </div>
+        </div>
+
+        <div class="detail-info">
+            <span class="status-label">捜索中</span>
+            <h2 id="detail-name">黒色の財布</h2>
+
+            <table class="detail-table">
+                <tr>
+                    <th>紛失日時</th>
+                    <td id="detail-date">2026年11月20日</td>
+                </tr>
+                <tr>
+                    <th>紛失場所</th>
+                    <td id="detail-place">学生食堂</td>
+                </tr>
+                <tr>
+                    <th>特徴・詳細</th>
+                    <td id="detail-description">
+                        黒色の二つ折り財布です。
+                    </td>
+                </tr>
+                <tr>
+                    <th>登録状況</th>
+                    <td>捜索中</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="detail-notice">
+        <p>
+            お心当たりのある落とし物が見つかった場合は、
+            学校の管理者にお問い合わせください。
+        </p>
+    </div>
+
+    <div class="detail-actions">
+        <a href="missinglist.html" class="back-button">
+            一覧に戻る
+        </a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>落とし物管理システム</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

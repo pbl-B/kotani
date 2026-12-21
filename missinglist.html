@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>紛失物一覧 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1>落とし物管理システム</h1>
+        <nav>
+            <a href="lostlist.html">落とし物一覧</a>
+            <a href="missinglist.html">紛失物一覧</a>
+            <a href="login.html">ログアウト</a>
+        </nav>
+    </div>
+</header>
+
+<main class="list-container">
+
+    <div class="page-heading">
+        <h2>紛失物一覧</h2>
+        <p>学生が登録した紛失物を確認できます。</p>
+    </div>
+
+    <div class="search-area">
+        <div class="search-box">
+            <input
+                type="text"
+                id="missing-keyword"
+                placeholder="物の名前・紛失場所で検索"
+            >
+            <button
+                type="button"
+                class="login-button"
+                onclick="searchMissingItems()"
+            >
+                検索
+            </button>
+        </div>
+    </div>
+
+    <p id="missing-result-count">3件の紛失物</p>
+
+    <div class="item-list" id="missing-item-list">
+
+        <!-- 紛失物1 -->
+        <div class="item-card"
+             data-name="黒色の財布"
+             data-place="学生食堂">
+
+            <div class="item-image">
+                <div class="placeholder">写真なし</div>
+            </div>
+
+            <div class="item-info">
+                <span class="category-tag">捜索中</span>
+                <h3>黒色の財布</h3>
+                <p>紛失場所：学生食堂</p>
+                <p>紛失日時：2026年11月20日</p>
+                <a href="missingdetail.html?id=1"
+                   class="detail-button">
+                    詳細を見る
+                </a>
+            </div>
+        </div>
+
+        <!-- 紛失物2 -->
+        <div class="item-card"
+             data-name="ワイヤレスイヤホン"
+             data-place="図書館">
+
+            <div class="item-image">
+                <div class="placeholder">写真なし</div>
+            </div>
+
+            <div class="item-info">
+                <span class="category-tag">捜索中</span>
+                <h3>ワイヤレスイヤホン</h3>
+                <p>紛失場所：図書館</p>
+                <p>紛失日時：2026年11月22日</p>
+                <a href="missingdetail.html?id=2"
+                   class="detail-button">
+                    詳細を見る
+                </a>
+            </div>
+        </div>
+
+        <!-- 紛失物3 -->
+        <div class="item-card"
+             data-name="青色の筆箱"
+             data-place="3号館">
+
+            <div class="item-image">
+                <div class="placeholder">写真なし</div>
+            </div>
+
+            <div class="item-info">
+                <span class="category-tag">捜索中</span>
+                <h3>青色の筆箱</h3>
+                <p>紛失場所：3号館</p>
+                <p>紛失日時：2026年11月24日</p>
+                <a href="missingdetail.html?id=3"
+                   class="detail-button">
+                    詳細を見る
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="missing-no-result" class="no-result" hidden>
+        該当する紛失物はありません。
+    </p>
+
+</main>
+
+<footer class="footer">
+    <p>落とし物管理システム</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

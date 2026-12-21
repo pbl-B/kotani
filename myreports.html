@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自分の紛失物管理 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1>落とし物管理システム</h1>
+        <nav>
+            <a href="lostlist.html">落とし物一覧</a>
+            <a href="missinglist.html">紛失物一覧</a>
+            <a href="login.html">ログアウト</a>
+        </nav>
+    </div>
+</header>
+
+<main class="list-container">
+
+    <div class="page-heading">
+        <h2>自分の紛失物管理</h2>
+        <p>自分が登録した紛失物の確認・編集ができます。</p>
+    </div>
+
+    <div class="myreports-heading">
+        <a href="missregister.html" class="login-button">
+            ＋ 紛失物を登録する
+        </a>
+    </div>
+
+    <p id="myreports-count">登録件数：2件</p>
+
+    <div id="myreports-list" class="item-list">
+
+        <!-- JavaScriptで一覧を表示します -->
+
+    </div>
+
+    <p id="myreports-empty" class="no-result" hidden>
+        登録した紛失物はありません。
+    </p>
+
+</main>
+
+<footer class="footer">
+    <p>落とし物管理システム</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

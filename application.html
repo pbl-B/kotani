@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>受け取り申請 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1>落とし物管理システム</h1>
+        <nav>
+            <a href="lostlist.html">落とし物一覧</a>
+            <a href="missinglist.html">紛失物一覧</a>
+            <a href="login.html">ログアウト</a>
+        </nav>
+    </div>
+</header>
+
+<main class="register-container">
+
+    <div class="page-heading">
+        <h2>受け取り申請</h2>
+        <p>落とし物の受け取りを希望する場合は、以下を入力してください。</p>
+    </div>
+
+    <div class="application-item">
+        <h3>申請対象の落とし物</h3>
+        <p id="application-item-name">黒色の財布</p>
+        <p id="application-item-place">拾得場所：学生食堂</p>
+    </div>
+
+    <form id="application-form" class="register-form">
+
+        <div class="form-group">
+            <label for="preferred-datetime">
+                受け取り希望日時 <span class="required">必須</span>
+            </label>
+            <input
+                type="datetime-local"
+                id="preferred-datetime"
+                name="preferred_datetime"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="application-message">
+                申請内容 <span class="required">必須</span>
+            </label>
+            <textarea
+                id="application-message"
+                name="message"
+                rows="5"
+                placeholder="自分の物だと思う理由や、物の特徴などを入力してください。"
+                required
+            ></textarea>
+        </div>
+
+        <p class="input-note">
+            申請後、管理者が内容を確認して登録メールアドレス宛てに連絡します。
+            実際の返却時には学校で本人確認を行います。
+        </p>
+
+        <div class="register-actions">
+            <a href="lostlist.html" class="back-button">戻る</a>
+            <button type="submit" class="login-button">
+                申請内容を確認する
+            </button>
+        </div>
+
+    </form>
+</main>
+
+<footer class="footer">
+    <p>落とし物管理システム</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

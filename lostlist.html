@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>落とし物一覧 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header-inner">
+            <h1>落とし物管理システム</h1>
+            <nav>
+                <a href="lostlist.html" class="active">落とし物一覧</a>
+                <a href="lostregister.html">落とし物登録</a>
+                <a href="login.html">ログアウト</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="list-container">
+
+        <!-- ページタイトル -->
+        <section class="page-heading">
+            <h2>落とし物一覧</h2>
+            <p>登録されている落とし物を検索できます。</p>
+        </section>
+
+        <!-- 検索エリア -->
+        <section class="search-area">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="keyword"
+                    placeholder="落とし物の名前や場所を入力"
+                >
+                <button type="button" onclick="searchItems()">
+                    検索
+                </button>
+            </div>
+
+            <div class="filter-box">
+                <label for="category">カテゴリ：</label>
+                <select id="category" onchange="searchItems()">
+                    <option value="">すべて</option>
+                    <option value="電子機器">電子機器</option>
+                    <option value="財布・貴重品">財布・貴重品</option>
+                    <option value="文房具">文房具</option>
+                    <option value="衣類">衣類</option>
+                    <option value="その他">その他</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- 検索結果 -->
+        <section class="items-section">
+
+            <div class="result-heading">
+                <h3>落とし物の一覧</h3>
+                <p id="result-count">3件の落とし物</p>
+            </div>
+
+            <div class="item-list" id="item-list">
+
+                <!-- 落とし物1 -->
+                <article class="item-card"
+                    data-name="黒色の財布"
+                    data-place="学生食堂"
+                    data-category="財布・貴重品">
+
+                    <div class="item-image placeholder">
+                        財布
+                    </div>
+
+                    <div class="item-info">
+                        <span class="category-tag">財布・貴重品</span>
+                        <h4>黒色の財布</h4>
+                        <p>発見場所：学生食堂</p>
+                        <p>発見日：2026年11月20日</p>
+
+                        <a href="lostdetail.html?id=1" class="detail-button">
+                            詳細を見る
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- 落とし物2 -->
+                <article class="item-card"
+                    data-name="ワイヤレスイヤホン"
+                    data-place="図書館"
+                    data-category="電子機器">
+
+                    <div class="item-image placeholder">
+                        イヤホン
+                    </div>
+
+                    <div class="item-info">
+                        <span class="category-tag">電子機器</span>
+                        <h4>ワイヤレスイヤホン</h4>
+                        <p>発見場所：図書館</p>
+                        <p>発見日：2026年11月22日</p>
+
+                        <a href="lostdetail.html?id=2" class="detail-button">
+                            詳細を見る
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- 落とし物3 -->
+                <article class="item-card"
+                    data-name="青色の筆箱"
+                    data-place="3号館"
+                    data-category="文房具">
+
+                    <div class="item-image placeholder">
+                        筆箱
+                    </div>
+
+                    <div class="item-info">
+                        <span class="category-tag">文房具</span>
+                        <h4>青色の筆箱</h4>
+                        <p>発見場所：3号館</p>
+                        <p>発見日：2026年11月24日</p>
+
+                        <a href="lostdetail.html?id=3" class="detail-button">
+                            詳細を見る
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="no-result" class="no-result" hidden>
+                該当する落とし物は見つかりませんでした。
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 落とし物管理システム</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

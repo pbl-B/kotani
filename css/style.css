@@ -1,0 +1,989 @@
+
+/* 全体設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Noto Sans JP",
+        "Yu Gothic",
+        "Meiryo",
+        sans-serif;
+
+    background-color: #f0f5fb;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ログイン画面全体 */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ログインカード */
+.login-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 50, 100, 0.08);
+}
+
+/* ロゴ部分 */
+.logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    margin: 0 auto 15px;
+}
+
+.logo h1 {
+    font-size: 21px;
+    color: #1e3a5f;
+    margin-bottom: 5px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #888;
+}
+
+/* ログイン見出し */
+.login-heading {
+    margin-bottom: 25px;
+}
+
+.login-heading h2 {
+    font-size: 23px;
+    color: #1e3a5f;
+    margin-bottom: 8px;
+}
+
+.login-heading p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* 入力フォーム */
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 12px;
+
+    border: 1px solid #d5deea;
+    border-radius: 6px;
+
+    font-size: 14px;
+    outline: none;
+
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+/* ログインボタン */
+.login-button {
+    width: 100%;
+    height: 48px;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* フッター */
+.login-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.login-footer p {
+    font-size: 12px;
+    color: #999;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 480px) {
+
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .login-heading h2 {
+        font-size: 21px;
+    }
+}
+
+/* ==========================
+   落とし物一覧画面
+========================== */
+
+/* ヘッダー */
+.header {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 18px 30px;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.header h1 {
+    font-size: 20px;
+}
+
+.header nav {
+    display: flex;
+    gap: 22px;
+}
+
+.header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    text-decoration: underline;
+}
+
+/* メインコンテンツ */
+.list-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h2 {
+    color: #1e3a5f;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* 検索エリア */
+.search-area {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    box-shadow: 0 2px 10px rgba(0, 50, 100, 0.05);
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #d5deea;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.search-box button {
+    width: 100px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-box button:hover {
+    background-color: #1d4ed8;
+}
+
+.filter-box {
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.filter-box select {
+    padding: 8px 12px;
+    border: 1px solid #d5deea;
+    border-radius: 5px;
+    margin-left: 8px;
+}
+
+/* 一覧 */
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.result-heading h3 {
+    color: #1e3a5f;
+    font-size: 19px;
+}
+
+.result-heading p {
+    font-size: 13px;
+    color: #777;
+}
+
+.item-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 落とし物カード */
+.item-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 50, 100, 0.07);
+    border: 1px solid #e8edf5;
+}
+
+.item-image {
+    height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.placeholder {
+    background-color: #eaf2ff;
+}
+
+.item-info {
+    padding: 20px;
+}
+
+.category-tag {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #eaf2ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.item-info h4 {
+    font-size: 18px;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.item-info p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.detail-button {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    padding: 11px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.detail-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* 検索結果なし */
+.no-result {
+    text-align: center;
+    padding: 40px 10px;
+    color: #777;
+}
+
+/* フッター */
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .item-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .item-list {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+        height: 42px;
+    }
+}
+
+
+/* ==========================
+   落とし物詳細画面
+========================== */
+
+.detail-container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* パンくずリスト */
+.breadcrumb {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.breadcrumb a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* ページタイトル */
+.detail-page-title {
+    font-size: 25px;
+    color: #1e3a5f;
+    margin-bottom: 25px;
+}
+
+/* 詳細カード */
+.detail-card {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 50, 100, 0.07);
+}
+
+/* 画像 */
+.detail-image .placeholder {
+    width: 100%;
+    min-height: 300px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 情報 */
+.detail-info h3 {
+    font-size: 25px;
+    color: #1e3a5f;
+    margin: 12px 0;
+}
+
+/* 保管状態 */
+.status-label {
+    display: inline-block;
+    background-color: #e2f5e9;
+    color: #21834a;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* 詳細テーブル */
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.detail-table th,
+.detail-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #e8edf5;
+    font-size: 13px;
+    text-align: left;
+}
+
+.detail-table th {
+    width: 35%;
+    color: #555;
+    background-color: #f7f9fc;
+}
+
+.detail-table td {
+    color: #333;
+}
+
+/* 注意書き */
+.detail-notice {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #666;
+    margin: 20px 0;
+}
+
+/* ボタン */
+.detail-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.back-button,
+.apply-button {
+    flex: 1;
+    text-align: center;
+    padding: 13px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.back-button {
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.back-button:hover {
+    background-color: #eff6ff;
+}
+
+.apply-button {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.apply-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 768px) {
+
+    .detail-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .detail-image .placeholder {
+        min-height: 220px;
+    }
+
+    .detail-actions {
+        flex-direction: column;
+    }
+}
+
+/* ==========================
+   落とし物登録画面
+========================== */
+
+.register-container {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* 登録フォーム */
+.register-form {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 50, 100, 0.07);
+}
+
+/* 必須表示 */
+.required {
+    display: inline-block;
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+/* 入力欄 */
+.register-form .form-group {
+    margin-bottom: 25px;
+}
+
+.register-form input,
+.register-form select,
+.register-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5deea;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    margin-top: 8px;
+    background-color: #ffffff;
+}
+
+.register-form input,
+.register-form select {
+    min-height: 45px;
+}
+
+.register-form textarea {
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.register-form input:focus,
+.register-form select:focus,
+.register-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.input-note {
+    font-size: 12px;
+    color: #888;
+    margin-top: 7px;
+}
+
+/* ボタン */
+.register-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.register-actions .back-button,
+.register-actions .apply-button {
+    min-width: 140px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 480px) {
+    .register-form {
+        padding: 22px;
+    }
+
+    .register-actions {
+        flex-direction: column;
+    }
+
+    .register-actions a,
+    .register-actions button {
+        width: 100%;
+    }
+}
+
+/* 紛失物一覧画面 */
+#missing-result-count {
+    margin: 20px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+#missing-item-list {
+    margin-top: 10px;
+}
+
+#missing-no-result {
+    text-align: center;
+    padding: 40px 10px;
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    #missing-item-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 紛失物詳細画面 */
+#missing-image {
+    width: 100%;
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f4f8;
+    color: #888;
+    border-radius: 8px;
+}
+
+#detail-name {
+    margin: 15px 0 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.status-label {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background-color: #e0edff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-table th,
+.detail-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.detail-table th {
+    width: 30%;
+    background-color: #f8fafc;
+    font-weight: normal;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .detail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-table th {
+        width: 35%;
+    }
+}
+
+/* 自分の紛失物管理画面 */
+.myreports-heading {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+
+#myreports-count {
+    margin: 20px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.myreport-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.myreport-card h3 {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+.myreport-card p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.myreport-status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #e0edff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.myreport-status.resolved {
+    background: #e5e7eb;
+    color: #555;
+}
+
+.myreport-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.myreport-actions button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.myreport-edit {
+    background: #2563eb;
+    color: white;
+}
+
+.myreport-resolve {
+    background: #e5e7eb;
+    color: #333;
+}
+
+.myreport-delete {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.myreport-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .myreports-heading {
+        justify-content: stretch;
+    }
+
+    .myreports-heading a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 受け取り申請画面 */
+.application-item {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.application-item h3 {
+    color: #1d4ed8;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.application-item p {
+    margin: 6px 0;
+    color: #333;
+}
+
+.application-item #application-item-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.application-form-note {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* 申請内容確認画面 */
+.confirm-content {
+    background-color: #ffffff;
+    border: 1px solid #dbe3ed;
+    border-radius: 8px;
+    padding: 24px;
+    margin: 24px 0;
+}
+
+.confirm-row {
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.confirm-row:last-child {
+    border-bottom: none;
+}
+
+.confirm-label {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.confirm-row p {
+    color: #222;
+    font-size: 16px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#confirm-back {
+    border: none;
+    cursor: pointer;
+}
+
+#confirm-submit {
+    border: none;
+    cursor: pointer;
+}
+
+/* 申請完了画面 */
+.complete-container {
+    max-width: 650px;
+    margin: 70px auto;
+    padding: 40px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.complete-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background-color: #dcfce7;
+    color: #16a34a;
+    font-size: 42px;
+    line-height: 70px;
+    font-weight: bold;
+}
+
+.complete-container h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.complete-message {
+    color: #444;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.complete-note {
+    background-color: #eff6ff;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 30px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.complete-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.complete-actions a {
+    display: inline-block;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-align: center;
+}

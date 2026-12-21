@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>落とし物登録 | 落とし物管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <h1>落とし物管理システム</h1>
+        <nav>
+            <a href="lostlist.html">落とし物一覧</a>
+            <a href="lostregister.html">落とし物登録</a>
+            <a href="login.html">ログアウト</a>
+        </nav>
+    </div>
+</header>
+
+<main class="register-container">
+    <div class="page-heading">
+        <h2>落とし物登録</h2>
+        <p>拾った物の情報を入力してください。</p>
+    </div>
+
+    <form id="register-form" class="register-form">
+
+        <div class="form-group">
+            <label for="item-name">
+                落とし物の名前 <span class="required">必須</span>
+            </label>
+            <input
+                type="text"
+                id="item-name"
+                name="item_name"
+                placeholder="例：黒色の財布"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="item-date">
+                拾得日時 <span class="required">必須</span>
+            </label>
+            <input
+                type="datetime-local"
+                id="item-date"
+                name="found_date"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="item-place">
+                拾得場所 <span class="required">必須</span>
+            </label>
+            <input
+                type="text"
+                id="item-place"
+                name="found_location"
+                placeholder="例：工学部4号館"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="item-description">
+                特徴・詳細 <span class="required">必須</span>
+            </label>
+            <textarea
+                id="item-description"
+                name="description"
+                rows="5"
+                placeholder="色、形、大きさ、特徴などを入力してください。"
+                required
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="item-image">写真（任意）</label>
+            <input
+                type="file"
+                id="item-image"
+                name="image"
+                accept="image/*"
+            >
+            <p class="input-note">
+                落とし物の写真がある場合は選択してください。
+            </p>
+        </div>
+
+        <div class="register-actions">
+            <a href="lostlist.html" class="back-button">戻る</a>
+            <button type="submit" class="login-button">
+                登録する
+            </button>
+        </div>
+
+    </form>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
